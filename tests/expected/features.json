@@ -1,0 +1,1396 @@
+{
+ "_source": "legacy-start · Wagtail 2.16.3 · Python 3.10.22",
+ "K01": {
+  "menu": [
+   [
+    "Breads",
+    "/breads/"
+   ],
+   [
+    "Locations",
+    "/locations/"
+   ],
+   [
+    "Blog",
+    "/blog/"
+   ],
+   [
+    "Gallery",
+    "/gallery/"
+   ],
+   [
+    "Contact Us",
+    "/contact-us/"
+   ],
+   [
+    "About",
+    "/about/"
+   ]
+  ],
+  "status": [
+   200,
+   200,
+   200,
+   200,
+   200,
+   200
+  ]
+ },
+ "K02": [
+  [
+   "/breads/",
+   [
+    "Breads"
+   ]
+  ],
+  [
+   "/locations/",
+   [
+    "Locations"
+   ]
+  ],
+  [
+   "/blog/",
+   [
+    "Blog"
+   ]
+  ],
+  [
+   "/gallery/",
+   [
+    "Gallery"
+   ]
+  ],
+  [
+   "/contact-us/",
+   [
+    "Contact Us"
+   ]
+  ],
+  [
+   "/about/",
+   [
+    "About"
+   ]
+  ]
+ ],
+ "K03": {
+  "button_label": "Mobile menu",
+  "toggle": "collapse",
+  "target": "#main-navigation",
+  "target_is_collapsible_nav": true,
+  "scripts": [
+   "/static/js/jquery-1.12.4.min.js",
+   "/static/js/bootstrap.min.js"
+  ],
+  "scripts_found": [
+   true,
+   true
+  ]
+ },
+ "K04": {
+  "text": "The Wagtail Bakery",
+  "href": "/"
+ },
+ "K05": {
+  "redirects": [
+   [
+    "/search/?q=bread",
+    301
+   ]
+  ],
+  "status": 200,
+  "results": [
+   [
+    "Bread",
+    "Bagel",
+    "/breads/bagel/"
+   ],
+   [
+    "Bread",
+    "Black bread",
+    "/breads/black-bread/"
+   ],
+   [
+    "Blog post:",
+    "Bread and Circuses",
+    "/blog/bread-circuses/"
+   ],
+   [
+    "Blog post:",
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/"
+   ],
+   [
+    "Blog post:",
+    "The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/"
+   ],
+   [
+    "Blog post:",
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/"
+   ]
+  ]
+ },
+ "K06": {
+  "/locations/akranes/": [
+   [
+    "Home",
+    "/",
+    true
+   ],
+   [
+    "Locations",
+    "/locations/",
+    false
+   ],
+   [
+    "Akranes",
+    null,
+    false
+   ]
+  ],
+  "/breads/anadama-bread/": [
+   [
+    "Home",
+    "/",
+    true
+   ],
+   [
+    "Breads",
+    "/breads/",
+    false
+   ],
+   [
+    "Anadama",
+    null,
+    false
+   ]
+  ],
+  "/blog/wild-yeast/": [
+   [
+    "Home",
+    "/",
+    true
+   ],
+   [
+    "Blog",
+    "/blog/",
+    false
+   ],
+   [
+    "Tracking Wild Yeast",
+    null,
+    false
+   ]
+  ]
+ },
+ "K07": {
+  "icons": [
+   [
+    "https://github.com/wagtail/wagtail",
+    [
+     "fa-github"
+    ]
+   ],
+   [
+    "https://twitter.com/wagtailcms",
+    [
+     "fa-twitter"
+    ]
+   ],
+   [
+    "https://wagtail.org/",
+    [
+     "fa-link"
+    ]
+   ]
+  ],
+  "footer_text": "Copyright The Wagtail Bakery , 2019. All rights reserved. \"If you read a lot you're well read / If you eat a lot you're well bread.\"",
+  "fontawesome_css_defines_icons": true
+ },
+ "K08": {
+  "title": "Welcome to the Wagtail Bakery!",
+  "lead": "A sample site designed to demonstrate the capabilities of the Wagtail Content Management System.",
+  "cta": [
+   "Learn more about Wagtail",
+   "/about/"
+  ],
+  "promo": "Our most excellent bread There's a lot that we can say about our bread but frankly we think you need to taste it to believe it. Crafted from lines of Python, Django and the old staples of HTML, CSS and JS we think you'll love what we're baking. With our demonstrations across our fair Island you're never far from a treat. Come visit us whenever you're nearby.",
+  "features": [
+   {
+    "title": "Breads",
+    "items": [
+     [
+      "Anadama",
+      "/breads/anadama-bread/"
+     ],
+     [
+      "Anpan",
+      "/breads/anpan/"
+     ],
+     [
+      "Appam",
+      "/breads/appam-hoppers/"
+     ],
+     [
+      "Arepa",
+      "/breads/arepa/"
+     ]
+    ]
+   },
+   {
+    "title": "Locations",
+    "items": [
+     [
+      "Hof",
+      "/locations/new-york/"
+     ],
+     [
+      "Reykjavik",
+      "/locations/reykjavik/"
+     ],
+     [
+      "Vik",
+      "/locations/london/"
+     ]
+    ]
+   },
+   {
+    "title": "Blog",
+    "items": [
+     [
+      "Tracking Wild Yeast",
+      null
+     ],
+     [
+      "Bread and Circuses",
+      null
+     ],
+     [
+      "The Great Icelandic Baking Show",
+      null
+     ],
+     [
+      "The Joy of (Baking) Soda",
+      null
+     ],
+     [
+      "The Greatest Thing Since Sliced Bread",
+      null
+     ],
+     [
+      "Desserts with Benefits",
+      null
+     ]
+    ]
+   }
+  ],
+  "body": "Bread is a staple food prepared from a dough of flour and water , usually by baking . Throughout recorded history it has been popular around the world and is one of the oldest artificial foods, having been of importance since the dawn of agriculture . Proportions of types of flour and other ingredients vary widely, as do modes of preparation. As a result, types, shapes, sizes, and textures of breads differ around the world. Bread may be leavened by processes such as reliance on naturally occurring sourdough microbes, chemicals, industrially produced yeast, or high-pressure aeration. Some bread is cooked before it can leaven, including for traditional or religious reasons. Non-cereal ingredients such as fruits, nuts and fats may be included. Commercial bread commonly contains additives to improve flavor, texture, color, shelf life, and ease of manufacturing."
+ },
+ "K09": [
+  [
+   "The Great Icelandic Baking Show",
+   "/blog/icelandic-baking/"
+  ],
+  [
+   "Desserts with Benefits",
+   "/blog/desserts-benefits/"
+  ],
+  [
+   "Bread and Circuses",
+   "/blog/bread-circuses/"
+  ],
+  [
+   "The Joy of (Baking) Soda",
+   "/blog/joy-baking-soda/"
+  ],
+  [
+   "The Greatest Thing Since Sliced Bread",
+   "/blog/sliced-bread/"
+  ],
+  [
+   "Tracking Wild Yeast",
+   "/blog/wild-yeast/"
+  ]
+ ],
+ "K10": [
+  [
+   "The Great Icelandic Baking Show",
+   "Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through …",
+   "March 21, 2019 by Lightnin' Hopkins"
+  ],
+  [
+   "Desserts with Benefits",
+   "A Boston cream pie is a yellow butter cake that is filled with custard or …",
+   "Feb. 24, 2019 by Olivia Ava"
+  ],
+  [
+   "Bread and Circuses",
+   "Baking is a method of cooking food that uses prolonged dry heat, normally in an …",
+   "Feb. 14, 2019 by Olivia Ava"
+  ],
+  [
+   "The Joy of (Baking) Soda",
+   "During the early years of European settlement of the Americas, settlers and some groups of …",
+   "Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson"
+  ],
+  [
+   "The Greatest Thing Since Sliced Bread",
+   "Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to …",
+   "Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins"
+  ],
+  [
+   "Tracking Wild Yeast",
+   "Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal …",
+   "Jan. 12, 2019 by Roberta Johnson"
+  ]
+ ],
+ "K11": [
+  [
+   "baking",
+   "/blog/tags/baking"
+  ],
+  [
+   "dessert",
+   "/blog/tags/dessert"
+  ],
+  [
+   "fermentation",
+   "/blog/tags/fermentation"
+  ],
+  [
+   "fire",
+   "/blog/tags/fire"
+  ],
+  [
+   "grain",
+   "/blog/tags/grain"
+  ],
+  [
+   "sandwich",
+   "/blog/tags/sandwich"
+  ],
+  [
+   "soda",
+   "/blog/tags/soda"
+  ],
+  [
+   "yeast",
+   "/blog/tags/yeast"
+  ]
+ ],
+ "K12": {
+  "viewing": "Viewing all blog posts by yeast",
+  "titles": [
+   "Tracking Wild Yeast",
+   "Bread and Circuses",
+   "The Joy of (Baking) Soda"
+  ]
+ },
+ "K13": {
+  "/blog/tags/baking": [
+   "The Greatest Thing Since Sliced Bread"
+  ],
+  "/blog/tags/dessert": [
+   "Desserts with Benefits"
+  ],
+  "/blog/tags/fermentation": [
+   "Tracking Wild Yeast",
+   "The Great Icelandic Baking Show"
+  ],
+  "/blog/tags/fire": [
+   "Bread and Circuses"
+  ],
+  "/blog/tags/grain": [
+   "The Great Icelandic Baking Show",
+   "The Joy of (Baking) Soda"
+  ],
+  "/blog/tags/sandwich": [
+   "The Greatest Thing Since Sliced Bread"
+  ],
+  "/blog/tags/soda": [
+   "The Joy of (Baking) Soda"
+  ],
+  "/blog/tags/yeast": [
+   "Tracking Wild Yeast",
+   "Bread and Circuses",
+   "The Joy of (Baking) Soda"
+  ]
+ },
+ "K14": {
+  "redirects": [
+   [
+    "/blog/",
+    302
+   ]
+  ],
+  "status": 200,
+  "messages": [
+   "There are no blog posts tagged with \"nope\""
+  ]
+ },
+ "K15": {
+  "breads": [
+   [
+    "Bolani",
+    "/breads/bolani/",
+    [
+     "Origin Afghanistan",
+     "Type Flatbread"
+    ]
+   ],
+   [
+    "Black bread",
+    "/breads/black-bread/",
+    [
+     "Origin Scandinavia",
+     "Type Rye bread"
+    ]
+   ],
+   [
+    "Bhakri",
+    "/breads/bhakri/",
+    [
+     "Origin India Pakistan",
+     "Type Unleavened Flatbread"
+    ]
+   ],
+   [
+    "Bazin",
+    "/breads/bazin/",
+    [
+     "Origin Libya",
+     "Type Unleavened bread"
+    ]
+   ],
+   [
+    "Bammy",
+    "/breads/bammy/",
+    [
+     "Origin Jamaica",
+     "Type Flatbread"
+    ]
+   ],
+   [
+    "Baguette",
+    "/breads/baguette-french-stick-french-bread/",
+    [
+     "Origin France",
+     "Type Yeast bread"
+    ]
+   ],
+   [
+    "Bagel",
+    "/breads/bagel/",
+    [
+     "Origin Polish/Ashkenazi Jewish",
+     "Type Yeast bread"
+    ]
+   ],
+   [
+    "Arepa",
+    "/breads/arepa/",
+    [
+     "Origin South America (Northern)",
+     "Type Cornbread"
+    ]
+   ],
+   [
+    "Appam",
+    "/breads/appam-hoppers/",
+    [
+     "Origin India (Kerala) Sri Lanka",
+     "Type Varies widely"
+    ]
+   ],
+   [
+    "Anpan",
+    "/breads/anpan/",
+    [
+     "Origin Japan",
+     "Type Sweet bun"
+    ]
+   ],
+   [
+    "Anadama",
+    "/breads/anadama-bread/",
+    [
+     "Origin United States (New England)",
+     "Type Yeast bread"
+    ]
+   ]
+  ],
+  "pagination": "previous 1 (current) next"
+ },
+ "K16": [
+  [
+   "Akranes",
+   "/locations/akranes/",
+   "Skagabraut 43, 300 Akranes, Iceland",
+   "https://google.com/maps/?q=64.3214253,-22.0674947"
+  ],
+  [
+   "Hof",
+   "/locations/new-york/",
+   "Hof 2, Lækjarhús, 785 Öræfi, Iceland",
+   "https://google.com/maps/?q=63.9095213,-16.7093877"
+  ],
+  [
+   "Höfn",
+   "/locations/hofn/",
+   "Hafnarbraut, 780 Höfn í Hornafirði, Iceland",
+   "https://google.com/maps/?q=64.2518583,-15.2037097"
+  ],
+  [
+   "Reykjavik",
+   "/locations/reykjavik/",
+   "Laugavegur 36, 101 Reykjavík, Iceland",
+   "https://google.com/maps/?q=64.144018, -21.950953"
+  ],
+  [
+   "Selfoss",
+   "/locations/wellington/",
+   "Eyravegur, 800 Selfoss, Iceland",
+   "https://google.com/maps/?q=63.9375899, -21.0419085"
+  ],
+  [
+   "Vik",
+   "/locations/london/",
+   "Klettsvegi 1, 870 Vík, Iceland",
+   "https://google.com/maps/?q=63.419061,-19.0064982"
+  ]
+ ],
+ "K17": {
+  "/locations/akranes/": {
+   "heading": "Opening hours",
+   "hours": [
+    [
+     "MON",
+     "9 a.m. - 6 p.m."
+    ],
+    [
+     "TUES",
+     "9 a.m. - 8 p.m."
+    ],
+    [
+     "WED",
+     "6 a.m. - 6 p.m."
+    ],
+    [
+     "THUR",
+     "9 a.m. - 10 p.m."
+    ],
+    [
+     "FRI",
+     "9 a.m. - 6 p.m."
+    ],
+    [
+     "SAT",
+     "9 a.m. - 1 p.m."
+    ],
+    [
+     "SUN",
+     "Closed"
+    ]
+   ],
+   "address": "Skagabraut 43, 300 Akranes, Iceland"
+  },
+  "/locations/new-york/": {
+   "heading": "Opening hours",
+   "hours": [
+    [
+     "MON",
+     "8 a.m. - 6 p.m."
+    ],
+    [
+     "TUES",
+     "8 a.m. - 8 p.m."
+    ],
+    [
+     "WED",
+     "8 a.m. - 8 p.m."
+    ],
+    [
+     "THUR",
+     "8 a.m. - 5 p.m."
+    ],
+    [
+     "FRI",
+     "8 a.m. - 5 p.m."
+    ],
+    [
+     "SAT",
+     "Closed"
+    ],
+    [
+     "SUN",
+     "Closed"
+    ]
+   ],
+   "address": "Hof 2, Lækjarhús, 785 Öræfi, Iceland"
+  },
+  "/locations/hofn/": {
+   "heading": "Opening hours",
+   "hours": [
+    [
+     "MON",
+     "9 a.m. - 6 p.m."
+    ],
+    [
+     "TUES",
+     "9 a.m. - 8 p.m."
+    ],
+    [
+     "WED",
+     "6 a.m. - 6 p.m."
+    ],
+    [
+     "THUR",
+     "9 a.m. - 10 p.m."
+    ],
+    [
+     "FRI",
+     "9 a.m. - 6 p.m."
+    ],
+    [
+     "SAT",
+     "9 a.m. - 1 p.m."
+    ],
+    [
+     "SUN",
+     "Closed"
+    ]
+   ],
+   "address": "Hafnarbraut, 780 Höfn í Hornafirði, Iceland"
+  },
+  "/locations/reykjavik/": {
+   "heading": "Opening hours",
+   "hours": [
+    [
+     "MON",
+     "9 a.m. - 6 p.m."
+    ],
+    [
+     "TUES",
+     "9 a.m. - 8 p.m."
+    ],
+    [
+     "WED",
+     "6 a.m. - 6 p.m."
+    ],
+    [
+     "THUR",
+     "9 a.m. - 10 p.m."
+    ],
+    [
+     "FRI",
+     "9 a.m. - 6 p.m."
+    ],
+    [
+     "SAT",
+     "9 a.m. - 1 p.m."
+    ],
+    [
+     "SUN",
+     "Closed"
+    ]
+   ],
+   "address": "Laugavegur 36, 101 Reykjavík, Iceland"
+  },
+  "/locations/wellington/": {
+   "heading": "Opening hours",
+   "hours": [
+    [
+     "MON",
+     "8 a.m. - 6 p.m."
+    ],
+    [
+     "TUES",
+     "Closed"
+    ],
+    [
+     "WED",
+     "9 a.m. - 6 p.m."
+    ],
+    [
+     "THUR",
+     "9 a.m. - 6 p.m."
+    ],
+    [
+     "FRI",
+     "9 a.m. - 6 p.m."
+    ],
+    [
+     "SAT",
+     "7 a.m. - 1 p.m."
+    ],
+    [
+     "SUN",
+     "Closed"
+    ]
+   ],
+   "address": "Eyravegur, 800 Selfoss, Iceland"
+  },
+  "/locations/london/": {
+   "heading": "Opening hours",
+   "hours": [
+    [
+     "MON",
+     "6 a.m. - 8 p.m."
+    ],
+    [
+     "TUES",
+     "5 a.m. - 9 p.m."
+    ],
+    [
+     "WED",
+     "8 a.m. - 6 p.m."
+    ],
+    [
+     "THUR",
+     "7 a.m. - 7 p.m."
+    ],
+    [
+     "FRI",
+     "Closed"
+    ],
+    [
+     "SAT",
+     "7 a.m. - 7 p.m."
+    ],
+    [
+     "SUN",
+     "9 a.m. - noon"
+    ]
+   ],
+   "address": "Klettsvegi 1, 870 Vík, Iceland"
+  }
+ },
+ "K18": {
+  "MON 10:00": {
+   "/locations/akranes/": "This location is currently open",
+   "/locations/new-york/": "This location is currently open",
+   "/locations/hofn/": "This location is currently open",
+   "/locations/reykjavik/": "This location is currently open",
+   "/locations/wellington/": "This location is currently open",
+   "/locations/london/": "This location is currently open"
+  },
+  "WED 07:30": {
+   "/locations/akranes/": "This location is currently open",
+   "/locations/new-york/": "Sorry, this location is currently closed",
+   "/locations/hofn/": "This location is currently open",
+   "/locations/reykjavik/": "This location is currently open",
+   "/locations/wellington/": "Sorry, this location is currently closed",
+   "/locations/london/": "Sorry, this location is currently closed"
+  },
+  "FRI 19:00": {
+   "/locations/akranes/": "Sorry, this location is currently closed",
+   "/locations/new-york/": "Sorry, this location is currently closed",
+   "/locations/hofn/": "Sorry, this location is currently closed",
+   "/locations/reykjavik/": "Sorry, this location is currently closed",
+   "/locations/wellington/": "Sorry, this location is currently closed",
+   "/locations/london/": "Sorry, this location is currently closed"
+  },
+  "SAT 12:00": {
+   "/locations/akranes/": "This location is currently open",
+   "/locations/new-york/": "Sorry, this location is currently closed",
+   "/locations/hofn/": "This location is currently open",
+   "/locations/reykjavik/": "This location is currently open",
+   "/locations/wellington/": "This location is currently open",
+   "/locations/london/": "This location is currently open"
+  },
+  "SUN 10:00": {
+   "/locations/akranes/": "Sorry, this location is currently closed",
+   "/locations/new-york/": "Sorry, this location is currently closed",
+   "/locations/hofn/": "Sorry, this location is currently closed",
+   "/locations/reykjavik/": "Sorry, this location is currently closed",
+   "/locations/wellington/": "Sorry, this location is currently closed",
+   "/locations/london/": "This location is currently open"
+  }
+ },
+ "K19": {
+  "TUE 10:00": {
+   "/locations/akranes/": "Sorry, this location is currently closed",
+   "/locations/new-york/": "Sorry, this location is currently closed",
+   "/locations/hofn/": "Sorry, this location is currently closed",
+   "/locations/reykjavik/": "Sorry, this location is currently closed",
+   "/locations/wellington/": "Sorry, this location is currently closed",
+   "/locations/london/": "Sorry, this location is currently closed"
+  },
+  "THU 10:00": {
+   "/locations/akranes/": "Sorry, this location is currently closed",
+   "/locations/new-york/": "Sorry, this location is currently closed",
+   "/locations/hofn/": "Sorry, this location is currently closed",
+   "/locations/reykjavik/": "Sorry, this location is currently closed",
+   "/locations/wellington/": "Sorry, this location is currently closed",
+   "/locations/london/": "Sorry, this location is currently closed"
+  }
+ },
+ "K20": {
+  "title": "Gallery",
+  "captions": [
+   "Breads 1",
+   "Breads 2",
+   "Breads 3",
+   "Breads 4",
+   "Breads 5",
+   "Breads 6",
+   "Yeast",
+   "Bedouins",
+   "Ølandshvedebrød",
+   "Soda Bread",
+   "Sandwich Bread"
+  ],
+  "images": 11
+ },
+ "K21": {
+  "bread": {
+   "searched": "You searched for “bread”",
+   "results": [
+    [
+     "Bread",
+     "Bagel",
+     "/breads/bagel/"
+    ],
+    [
+     "Bread",
+     "Black bread",
+     "/breads/black-bread/"
+    ],
+    [
+     "Blog post:",
+     "Bread and Circuses",
+     "/blog/bread-circuses/"
+    ],
+    [
+     "Blog post:",
+     "The Great Icelandic Baking Show",
+     "/blog/icelandic-baking/"
+    ],
+    [
+     "Blog post:",
+     "The Joy of (Baking) Soda",
+     "/blog/joy-baking-soda/"
+    ],
+    [
+     "Blog post:",
+     "The Greatest Thing Since Sliced Bread",
+     "/blog/sliced-bread/"
+    ]
+   ]
+  },
+  "yeast": {
+   "searched": "You searched for “yeast”",
+   "results": [
+    [
+     "Blog post:",
+     "Tracking Wild Yeast",
+     "/blog/wild-yeast/"
+    ]
+   ]
+  },
+  "akranes": {
+   "searched": "You searched for “akranes”",
+   "results": [
+    [
+     "Bread",
+     "Bazin",
+     "/breads/bazin/"
+    ],
+    [
+     "Location:",
+     "Akranes",
+     "/locations/akranes/"
+    ]
+   ]
+  },
+  "reykjavik": {
+   "searched": "You searched for “reykjavik”",
+   "results": [
+    [
+     "Location:",
+     "Reykjavik",
+     "/locations/reykjavik/"
+    ]
+   ]
+  },
+  "chocolate": {
+   "searched": "You searched for “chocolate”",
+   "results": [
+    [
+     "Location:",
+     "Hof",
+     "/locations/new-york/"
+    ],
+    [
+     "Location:",
+     "Reykjavik",
+     "/locations/reykjavik/"
+    ],
+    [
+     "Location:",
+     "Vik",
+     "/locations/london/"
+    ],
+    [
+     "Location:",
+     "Selfoss",
+     "/locations/wellington/"
+    ],
+    [
+     "Location:",
+     "Höfn",
+     "/locations/hofn/"
+    ],
+    [
+     "Location:",
+     "Akranes",
+     "/locations/akranes/"
+    ],
+    [
+     "Blog post:",
+     "Desserts with Benefits",
+     "/blog/desserts-benefits/"
+    ]
+   ]
+  }
+ },
+ "K22": [
+  "Blog post:",
+  "Bread",
+  "Location:"
+ ],
+ "K23": {
+  "empty": "Search results You didn’t search for anything!",
+  "no_results": "Search results No results found"
+ },
+ "K24": {
+  "fields": [
+   [
+    "Subject",
+    true,
+    "subject"
+   ],
+   [
+    "Your Name",
+    true,
+    "your_name"
+   ],
+   [
+    "Your Email",
+    true,
+    "your_email"
+   ],
+   [
+    "Purpose",
+    true,
+    "purpose"
+   ],
+   [
+    "Body",
+    true,
+    "body"
+   ]
+  ],
+  "options": [
+   "Comment",
+   "Question",
+   "Feedback"
+  ],
+  "status": 200,
+  "thanks": "Thanks! We've received your message and will get back to you shortly."
+ },
+ "K25": {
+  "status": 404,
+  "h1": "Page not found",
+  "h2": "Sorry, this page could not be found."
+ },
+ "K26": {
+  "/api/v2/pages/": {
+   "status": 200,
+   "json": {
+    "meta": {
+     "total_count": 30
+    },
+    "items": [
+     {
+      "id": 60,
+      "meta": {
+       "type": "base.HomePage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/60/",
+       "html_url": "http://127.0.0.1:8000/",
+       "slug": "home",
+       "first_published_at": "2019-02-10T16:24:31.388000Z",
+       "locale": "en"
+      },
+      "title": "Welcome to the Wagtail Bakery!"
+     },
+     {
+      "id": 3,
+      "meta": {
+       "type": "breads.BreadsIndexPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/3/",
+       "html_url": "http://127.0.0.1:8000/breads/",
+       "slug": "breads",
+       "first_published_at": "2019-02-10T11:34:11.560000Z",
+       "locale": "en"
+      },
+      "title": "Breads"
+     },
+     {
+      "id": 34,
+      "meta": {
+       "type": "breads.BreadPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/34/",
+       "html_url": "http://127.0.0.1:8000/breads/anadama-bread/",
+       "slug": "anadama-bread",
+       "first_published_at": "2019-02-10T13:00:21.882000Z",
+       "locale": "en"
+      },
+      "title": "Anadama"
+     },
+     {
+      "id": 35,
+      "meta": {
+       "type": "breads.BreadPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/35/",
+       "html_url": "http://127.0.0.1:8000/breads/anpan/",
+       "slug": "anpan",
+       "first_published_at": "2019-02-10T13:00:21.931000Z",
+       "locale": "en"
+      },
+      "title": "Anpan"
+     },
+     {
+      "id": 36,
+      "meta": {
+       "type": "breads.BreadPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/36/",
+       "html_url": "http://127.0.0.1:8000/breads/appam-hoppers/",
+       "slug": "appam-hoppers",
+       "first_published_at": "2019-02-10T13:00:21.980000Z",
+       "locale": "en"
+      },
+      "title": "Appam"
+     },
+     {
+      "id": 37,
+      "meta": {
+       "type": "breads.BreadPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/37/",
+       "html_url": "http://127.0.0.1:8000/breads/arepa/",
+       "slug": "arepa",
+       "first_published_at": "2019-02-10T13:00:22.029000Z",
+       "locale": "en"
+      },
+      "title": "Arepa"
+     },
+     {
+      "id": 39,
+      "meta": {
+       "type": "breads.BreadPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/39/",
+       "html_url": "http://127.0.0.1:8000/breads/bagel/",
+       "slug": "bagel",
+       "first_published_at": "2019-02-10T13:00:22.127000Z",
+       "locale": "en"
+      },
+      "title": "Bagel"
+     },
+     {
+      "id": 40,
+      "meta": {
+       "type": "breads.BreadPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/40/",
+       "html_url": "http://127.0.0.1:8000/breads/baguette-french-stick-french-bread/",
+       "slug": "baguette-french-stick-french-bread",
+       "first_published_at": "2019-02-10T13:00:22.180000Z",
+       "locale": "en"
+      },
+      "title": "Baguette"
+     },
+     {
+      "id": 42,
+      "meta": {
+       "type": "breads.BreadPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/42/",
+       "html_url": "http://127.0.0.1:8000/breads/bammy/",
+       "slug": "bammy",
+       "first_published_at": "2019-02-10T13:00:22.274000Z",
+       "locale": "en"
+      },
+      "title": "Bammy"
+     },
+     {
+      "id": 49,
+      "meta": {
+       "type": "breads.BreadPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/49/",
+       "html_url": "http://127.0.0.1:8000/breads/bazin/",
+       "slug": "bazin",
+       "first_published_at": "2019-02-10T13:00:22.655000Z",
+       "locale": "en"
+      },
+      "title": "Bazin"
+     },
+     {
+      "id": 53,
+      "meta": {
+       "type": "breads.BreadPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/53/",
+       "html_url": "http://127.0.0.1:8000/breads/bhakri/",
+       "slug": "bhakri",
+       "first_published_at": "2019-02-10T13:00:22.866000Z",
+       "locale": "en"
+      },
+      "title": "Bhakri"
+     },
+     {
+      "id": 57,
+      "meta": {
+       "type": "breads.BreadPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/57/",
+       "html_url": "http://127.0.0.1:8000/breads/black-bread/",
+       "slug": "black-bread",
+       "first_published_at": "2019-02-10T13:00:23.065000Z",
+       "locale": "en"
+      },
+      "title": "Black bread"
+     },
+     {
+      "id": 59,
+      "meta": {
+       "type": "breads.BreadPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/59/",
+       "html_url": "http://127.0.0.1:8000/breads/bolani/",
+       "slug": "bolani",
+       "first_published_at": "2019-02-10T13:00:23.169000Z",
+       "locale": "en"
+      },
+      "title": "Bolani"
+     },
+     {
+      "id": 63,
+      "meta": {
+       "type": "locations.LocationsIndexPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/63/",
+       "html_url": "http://127.0.0.1:8000/locations/",
+       "slug": "locations",
+       "first_published_at": "2019-02-10T16:39:04.527000Z",
+       "locale": "en"
+      },
+      "title": "Locations"
+     },
+     {
+      "id": 64,
+      "meta": {
+       "type": "locations.LocationPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/64/",
+       "html_url": "http://127.0.0.1:8000/locations/new-york/",
+       "slug": "new-york",
+       "first_published_at": "2019-02-10T16:39:55.909000Z",
+       "locale": "en"
+      },
+      "title": "Hof"
+     },
+     {
+      "id": 65,
+      "meta": {
+       "type": "locations.LocationPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/65/",
+       "html_url": "http://127.0.0.1:8000/locations/reykjavik/",
+       "slug": "reykjavik",
+       "first_published_at": "2019-02-11T23:10:22.386000Z",
+       "locale": "en"
+      },
+      "title": "Reykjavik"
+     },
+     {
+      "id": 66,
+      "meta": {
+       "type": "locations.LocationPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/66/",
+       "html_url": "http://127.0.0.1:8000/locations/london/",
+       "slug": "london",
+       "first_published_at": "2019-02-11T23:13:20.488000Z",
+       "locale": "en"
+      },
+      "title": "Vik"
+     },
+     {
+      "id": 67,
+      "meta": {
+       "type": "locations.LocationPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/67/",
+       "html_url": "http://127.0.0.1:8000/locations/wellington/",
+       "slug": "wellington",
+       "first_published_at": "2019-02-11T23:15:58.149000Z",
+       "locale": "en"
+      },
+      "title": "Selfoss"
+     },
+     {
+      "id": 78,
+      "meta": {
+       "type": "locations.LocationPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/78/",
+       "html_url": "http://127.0.0.1:8000/locations/hofn/",
+       "slug": "hofn",
+       "first_published_at": "2019-02-11T23:10:22.386000Z",
+       "locale": "en"
+      },
+      "title": "Höfn"
+     },
+     {
+      "id": 79,
+      "meta": {
+       "type": "locations.LocationPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/79/",
+       "html_url": "http://127.0.0.1:8000/locations/akranes/",
+       "slug": "akranes",
+       "first_published_at": "2019-02-11T23:10:22.386000Z",
+       "locale": "en"
+      },
+      "title": "Akranes"
+     }
+    ]
+   }
+  },
+  "/api/v2/pages/?offset=20": {
+   "status": 200,
+   "json": {
+    "meta": {
+     "total_count": 30
+    },
+    "items": [
+     {
+      "id": 61,
+      "meta": {
+       "type": "blog.BlogIndexPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/61/",
+       "html_url": "http://127.0.0.1:8000/blog/",
+       "slug": "blog",
+       "first_published_at": "2019-02-10T16:25:47.179000Z",
+       "locale": "en"
+      },
+      "title": "Blog"
+     },
+     {
+      "id": 62,
+      "meta": {
+       "type": "blog.BlogPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/62/",
+       "html_url": "http://127.0.0.1:8000/blog/wild-yeast/",
+       "slug": "wild-yeast",
+       "first_published_at": "2019-02-10T16:26:58.040000Z",
+       "locale": "en"
+      },
+      "title": "Tracking Wild Yeast"
+     },
+     {
+      "id": 68,
+      "meta": {
+       "type": "blog.BlogPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/68/",
+       "html_url": "http://127.0.0.1:8000/blog/bread-circuses/",
+       "slug": "bread-circuses",
+       "first_published_at": "2019-02-15T07:42:52.978000Z",
+       "locale": "en"
+      },
+      "title": "Bread and Circuses"
+     },
+     {
+      "id": 72,
+      "meta": {
+       "type": "blog.BlogPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/72/",
+       "html_url": "http://127.0.0.1:8000/blog/icelandic-baking/",
+       "slug": "icelandic-baking",
+       "first_published_at": "2019-02-21T08:07:11.832000Z",
+       "locale": "en"
+      },
+      "title": "The Great Icelandic Baking Show"
+     },
+     {
+      "id": 73,
+      "meta": {
+       "type": "blog.BlogPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/73/",
+       "html_url": "http://127.0.0.1:8000/blog/joy-baking-soda/",
+       "slug": "joy-baking-soda",
+       "first_published_at": "2019-02-21T08:12:04.176000Z",
+       "locale": "en"
+      },
+      "title": "The Joy of (Baking) Soda"
+     },
+     {
+      "id": 74,
+      "meta": {
+       "type": "blog.BlogPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/74/",
+       "html_url": "http://127.0.0.1:8000/blog/sliced-bread/",
+       "slug": "sliced-bread",
+       "first_published_at": "2019-02-21T08:17:21.604000Z",
+       "locale": "en"
+      },
+      "title": "The Greatest Thing Since Sliced Bread"
+     },
+     {
+      "id": 77,
+      "meta": {
+       "type": "blog.BlogPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/77/",
+       "html_url": "http://127.0.0.1:8000/blog/desserts-benefits/",
+       "slug": "desserts-benefits",
+       "first_published_at": "2019-03-22T06:31:05.324000Z",
+       "locale": "en"
+      },
+      "title": "Desserts with Benefits"
+     },
+     {
+      "id": 70,
+      "meta": {
+       "type": "base.GalleryPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/70/",
+       "html_url": "http://127.0.0.1:8000/gallery/",
+       "slug": "gallery",
+       "first_published_at": "2019-02-17T07:51:47.230000Z",
+       "locale": "en"
+      },
+      "title": "Gallery"
+     },
+     {
+      "id": 69,
+      "meta": {
+       "type": "base.FormPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/69/",
+       "html_url": "http://127.0.0.1:8000/contact-us/",
+       "slug": "contact-us",
+       "first_published_at": "2019-02-15T16:55:56.085000Z",
+       "locale": "en"
+      },
+      "title": "Contact Us"
+     },
+     {
+      "id": 76,
+      "meta": {
+       "type": "base.StandardPage",
+       "detail_url": "http://127.0.0.1:8000/api/v2/pages/76/",
+       "html_url": "http://127.0.0.1:8000/about/",
+       "slug": "about",
+       "first_published_at": "2019-03-17T07:03:16.637000Z",
+       "locale": "en"
+      },
+      "title": "About"
+     }
+    ]
+   }
+  }
+ },
+ "K27": {
+  "pages": 31,
+  "images": 37
+ }
+}

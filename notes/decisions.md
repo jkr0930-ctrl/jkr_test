@@ -10,3 +10,8 @@
 | 2026-12-09 | gap P8 requirements/production.txt | 이번 범위에서 뺀다(파일은 그대로 둔다) | 셋업이 설치하지 않은 운영 배포용이고, 로컬 유저 기능과 무관하다 |
 | 2026-12-09 | 원본 버그(K13 · K18 · K19 · K22) | 고치지 않고 지킨다 | 기능 중심 테스트는 「옳은 동작」이 아니라 「지금 동작」을 고정한다 |
 | 2026-12-09 | 문의 제출 데이터 | K24를 확인하며 실제 DB에 넣은 문의 1건(FormSubmission 1 → 2)은 그대로 둔다 | 페이지 · 이미지 수(K27)와 무관하다 |
+| 2026-12-09 | 테스트 데이터 | fixture(bakerydemo.json) 대신 원본 DB 스냅샷 `tests/data/bakerydemodb.sqlite3`를 쓰고, 테스트마다 임시 사본에 지금 판의 마이그레이션을 건다(`tests/runner.py`) | fixture에 Wagtail 6.0에서 없어진 모델(wagtailsearch.query 등)이 있어 새 판에서 데이터를 넣지 못한다. 스냅샷은 실제 DB를 올리는 길과 같다 |
+| 2026-12-09 | CONTRACT 완료 기준 6의 명령 | CONTRACT는 고치지 않고, 6번의 테스트 명령은 `--settings=tests.settings`를 붙여 읽는다(CLAUDE.md 「실행 명령」과 같다) | harness-ready 뒤로 CONTRACT를 바꾸지 않기로 했다. 테스트 전용 설정이 스냅샷 러너를 켠다 |
+| 2026-12-09 | 일부러 깨 보기 결과 · K05 보강 | 27줄 모두 넣은 버그를 잡았다(FAIL). K05가 헤더 폼의 action(`/search`)을 확인하지 않는 빈틈은 보강하지 않고 둔다 | 사람이 정함. 폼 주소가 바뀌면 K05 테스트가 잡지 못하므로, 올린 뒤 화면 확인(완료 기준 8)에서 헤더 검색창을 직접 써 본다 |
+| 2026-12-09 | 원격 저장소 | 산출물은 https://github.com/eunhye8143/bakerydemo-modernize 에 올린다(오전 모듈 실습 저장소 eunhye8143/test 와 따로) | 두 실습의 기록과 태그가 섞이지 않게 |
+| 2026-12-09 | 기준점 테스트 수 | `.\.venv\Scripts\python.exe manage.py test tests --settings=tests.settings` → `Ran 27 tests … OK` (원본 판, skipped 없음) | 완료 기준 6의 비교 기준 |

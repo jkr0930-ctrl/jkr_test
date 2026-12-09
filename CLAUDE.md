@@ -14,15 +14,17 @@
 | 하는 일 | 원본 (`.venv`, Python 3.10) | 올린 판 (`.venv312`, Python 3.12) |
 |---|---|---|
 | 서버 | `.\.venv\Scripts\python.exe manage.py runserver 8040` | `.\.venv312\Scripts\python.exe manage.py runserver 8040` |
-| 테스트 | `.\.venv\Scripts\python.exe manage.py test tests` | `.\.venv312\Scripts\python.exe manage.py test tests` |
-| 경고까지 보며 테스트 | — | `.\.venv312\Scripts\python.exe -Wa manage.py test tests` |
+| 테스트 | `.\.venv\Scripts\python.exe manage.py test tests --settings=tests.settings` | `.\.venv312\Scripts\python.exe manage.py test tests --settings=tests.settings` |
+| 경고까지 보며 테스트 | — | `.\.venv312\Scripts\python.exe -Wa manage.py test tests --settings=tests.settings` |
 | Django 점검 | `.\.venv\Scripts\python.exe manage.py check` | `.\.venv312\Scripts\python.exe manage.py check` |
 | 빠진 마이그레이션 | — | `.\.venv312\Scripts\python.exe manage.py makemigrations --check --dry-run` |
 | 설치된 판 | `py -3.12 ..\setup\kituv.py pip list -p .venv` | `.\.venv312\Scripts\python.exe -m pip list` |
 
 - 서버는 사람이 명령 창에서 켜고 끈다. 가상환경에 설치하기 전에는 서버를 끈다(Windows는 쓰는 파일이 잠긴다)
 - 키트 Python 3.12: `..\.tools\python\cpython-3.12.16-*\python.exe`. 새 가상환경은 `.venv312`이다
-- 실제 DB는 `bakerydemodb`, 백업은 저장소 밖 `..\bakerydemodb.before`다. 테스트는 별도 테스트 DB를 쓴다
+- 실제 DB는 `bakerydemodb`, 백업은 저장소 밖 `..\bakerydemodb.before`다
+- 테스트는 원본 DB 스냅샷(`tests/data/bakerydemodb.sqlite3`)의 임시 사본에 지금 판의 마이그레이션을 걸어 쓴다(`tests/runner.py`). 실제 DB는 건드리지 않는다
+- 기대값 수집 `tests/capture_expected.py`는 원본 판에서 기능 고정 때 한 번만 돈다. 다시 돌리지 않는다
 
 ## 폴더 규칙
 | 자리 | 내용 | Claude가 할 수 있는 일 |
