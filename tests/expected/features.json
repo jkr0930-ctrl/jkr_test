@@ -103,11 +103,6 @@
   "results": [
    [
     "Bread",
-    "Bagel",
-    "/breads/bagel/"
-   ],
-   [
-    "Bread",
     "Black bread",
     "/breads/black-bread/"
    ],
@@ -851,11 +846,6 @@
    "results": [
     [
      "Bread",
-     "Bagel",
-     "/breads/bagel/"
-    ],
-    [
-     "Bread",
      "Black bread",
      "/breads/black-bread/"
     ],
@@ -894,11 +884,6 @@
   "akranes": {
    "searched": "You searched for “akranes”",
    "results": [
-    [
-     "Bread",
-     "Bazin",
-     "/breads/bazin/"
-    ],
     [
      "Location:",
      "Akranes",
@@ -1392,5 +1377,9 @@
  "K27": {
   "pages": 31,
   "images": 37
- }
+ },
+ "_changes": [
+  "2026-12-09 사람이 정함: K05 · K21의 bread 검색 결과에서 Bagel을 뺐다 — 원본 Wagtail 2.16의 SQLite 검색 색인 누수 버그(이미지 39 Rye Bread → 페이지 39 Bagel)를 Wagtail 5.0이 고침. notes/analysis.md A1 · notes/decisions.md",
+  "2026-12-14 사람이 정함: K21의 akranes 검색 결과에서 Bazin을 뺐다 — 같은 색인 누수 버그(이미지 49 Akranes → 페이지 49 Bazin)를 Wagtail 5.0이 고침. notes/decisions.md"
+ ]
 }
